@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0",
+  "catalogue": "BeiCheck Smartphone Catalogue",
+  "last_reviewed": "2026-12-12",
+  "currency": "UGX",
+  "price_policy": "Prices are intentionally null until checked against a named seller and a dated offer. Do not display null as UGX 0 or as a live price.",
+  "products": [
+    {
+      "id": "samsung-galaxy-a56-5g",
+      "brand": "Samsung",
+      "model": "Galaxy A56 5G",
+      "category": "smartphones",
+      "region_availability": [
+        "Uganda",
+        "International"
+      ],
+      "key_specs": {
+        "display": "6.7-inch Super AMOLED, FHD+ (1080 x 2340), up to 120Hz",
+        "processor": "Octa-core",
+        "rear_camera": "50MP + 12MP + 5MP",
+        "front_camera": "12MP",
+        "battery": "5000mAh",
+        "memory_options": [
+          "8GB RAM"
+        ],
+        "storage_options": [
+          "128GB",
+          "256GB"
+        ],
+        "connectivity": "5G"
+      },
+      "prices": {
+        "UG": null,
+        "INT": null
+      },
+      "offers": [],
+      "official_spec_source": "https://www.samsung.com/africa_en/smartphones/galaxy-a/galaxy-a56-5g-awesome-light-gray-256gb-sm-a566bzawafb/",
+      "source_type": "manufacturer",
+      "specs_checked": "2026-12-12",
+      "price_status": "not_checked",
+      "notes": "Memory and storage combinations vary by market and exact SKU. Confirm local variant before listing."
+    },
+    {
+      "id": "apple-iphone-16e",
+      "brand": "Apple",
+      "model": "iPhone 16e",
+      "category": "smartphones",
+      "region_availability": [
+        "Uganda",
+        "International"
+      ],
+      "key_specs": {
+        "display": "6.1-inch OLED Super Retina XDR",
+        "processor": "Apple A18",
+        "rear_camera": "48MP Fusion main camera",
+        "front_camera": "12MP TrueDepth",
+        "battery": "Apple rates video playback up to 26 hours",
+        "storage_options": [
+          "128GB",
+          "256GB",
+          "512GB"
+        ],
+        "connectivity": "5G"
+      },
+      "prices": {
+        "UG": null,
+        "INT": null
+      },
+      "offers": [],
+      "official_spec_source": "https://support.apple.com/en-us/122208",
+      "source_type": "manufacturer",
+      "specs_checked": "2026-12-12",
+      "price_status": "not_checked",
+      "notes": "Apple does not publish RAM capacity. Battery figures are Apple's stated playback estimates, not a directly comparable mAh rating."
+    },
+    {
+      "id": "google-pixel-9a",
+      "brand": "Google",
+      "model": "Pixel 9a",
+      "category": "smartphones",
+      "region_availability": [
+        "Uganda",
+        "International"
+      ],
+      "key_specs": {
+        "display": "6.3-inch pOLED Actua display, 1080 x 2424, 60-120Hz",
+        "processor": "Google Tensor G4",
+        "rear_camera": "48MP wide + 13MP ultrawide",
+        "front_camera": "13MP",
+        "battery": "5100mAh typical",
+        "memory_options": [
+          "8GB RAM"
+        ],
+        "storage_options": [
+          "128GB",
+          "256GB"
+        ],
+        "connectivity": "5G"
+      },
+      "prices": {
+        "UG": null,
+        "INT": null
+      },
+      "offers": [],
+      "official_spec_source": "https://store.google.com/product/pixel_9a_specs?hl=en-US",
+      "source_type": "manufacturer",
+      "specs_checked": "2026-12-12",
+      "price_status": "not_checked",
+      "notes": "Google Store availability and price depend on country. Confirm regional model and network bands before a Uganda seller listing."
+    },
+    {
+      "id": "xiaomi-redmi-note-14-5g",
+      "brand": "Xiaomi",
+      "model": "Redmi Note 14 5G",
+      "category": "smartphones",
+      "region_availability": [
+        "Uganda",
+        "International"
+      ],
+      "key_specs": {
+        "display": "6.67-inch AMOLED, 2400 x 1080, up to 120Hz",
+        "processor": "MediaTek Dimensity 7025-Ultra",
+        "rear_camera": "108MP + 8MP ultrawide + 2MP macro (global specification)",
+        "front_camera": "20MP",
+        "battery": "5110mAh typical",
+        "charging": "45W wired charging",
+        "memory_options": [
+          "6GB",
+          "8GB",
+          "12GB RAM"
+        ],
+        "storage_options": [
+          "128GB",
+          "256GB",
+          "512GB"
+        ],
+        "connectivity": "5G"
+      },
+      "prices": {
+        "UG": null,
+        "INT": null
+      },
+      "offers": [],
+      "official_spec_source": "https://www.mi.com/global/product/redmi-note-14-5g/specs/",
+      "source_type": "manufacturer",
+      "specs_checked": "2026-12-12",
+      "price_status": "not_checked",
+      "notes": "Camera and memory variants differ by market. These details are for the global specification page, not every regional variant."
+    }
+  ],
+  "offer_record_template": {
+    "seller_name": "",
+    "seller_url": "",
+    "region": "Uganda",
+    "price": null,
+    "currency": "UGX",
+    "condition": "new",
+    "variant": "",
+    "checked_at": "",
+    "availability": "unknown",
+    "verification_note": ""
+  }
+}
