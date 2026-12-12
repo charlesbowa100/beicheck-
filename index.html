@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="BeiCheck helps you discover technology, software and gadgets worth considering.">
+<meta name="theme-color" content="#101b2d">
+<title>BeiCheck — Discover technology worth your money</title>
+<style>
+:root{--navy:#101b2d;--navy2:#182942;--gold:#e8b95c;--ink:#172235;--muted:#667085;--paper:#f5f7fa;--line:#e4e8ef;--white:#fff;--green:#18794e}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+a{color:inherit}.top{background:var(--navy);color:white}.wrap{width:min(1120px,92%);margin:auto}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-weight:900;letter-spacing:1.5px;font-size:24px;text-decoration:none}.brand span{color:var(--gold)}.navlinks{display:flex;gap:22px;align-items:center}.navlinks a{color:#dbe3ef;text-decoration:none;font-size:14px}.region{border:1px solid #506078;background:#1a2b43;color:white;border-radius:999px;padding:9px 12px}
+.hero{padding:58px 0 64px;background:radial-gradient(circle at 85% 20%,#293e5d 0,transparent 35%),var(--navy);color:white}.eyebrow{color:var(--gold);font-size:12px;font-weight:800;letter-spacing:2px;text-transform:uppercase}.hero h1{font-size:clamp(36px,6vw,62px);line-height:1.04;max-width:720px;margin:15px 0}.hero p{color:#c8d2e0;max-width:620px;font-size:17px}.searchbar{display:flex;max-width:650px;margin-top:26px;background:white;border-radius:12px;padding:6px;gap:6px}.searchbar input{flex:1;min-width:0;border:0;padding:13px;font-size:15px;outline:0}.searchbar button,.primary{border:0;background:var(--gold);color:#1b2431;font-weight:800;border-radius:9px;padding:12px 18px;cursor:pointer}.hero-note{font-size:12px!important;color:#9eacc0!important;margin-top:12px}
+main{padding:34px 0 70px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin:20px 0}.section-head h2{font-size:26px;margin:0}.section-head p{margin:4px 0 0;color:var(--muted)}.filters{display:flex;flex-wrap:wrap;gap:9px;margin:20px 0}.chip{border:1px solid var(--line);background:white;color:#344054;border-radius:999px;padding:8px 14px;cursor:pointer}.chip.active{background:var(--navy);color:white;border-color:var(--navy)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:white;border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;min-height:250px;box-shadow:0 5px 20px #18294208}.cardtop{display:flex;justify-content:space-between;align-items:center;gap:10px}.iconbox{width:46px;height:46px;border-radius:13px;background:#edf1f7;display:grid;place-items:center;font-size:23px}.tag{font-size:11px;font-weight:800;color:#475467;background:#f0f2f5;border-radius:999px;padding:5px 9px}.card h3{margin:14px 0 5px;font-size:18px}.card p{margin:0;color:var(--muted);font-size:13px}.meta{display:flex;gap:8px;flex-wrap:wrap;margin:13px 0;color:#667085;font-size:11px}.cardfoot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:13px}.textbtn{border:0;background:none;color:#1c4779;font-weight:800;cursor:pointer;padding:7px 0}.comparecheck{font-size:12px;color:#475467;display:flex;gap:6px;align-items:center}
+.notice{border:1px solid #f0dcae;background:#fff9eb;color:#6e531c;border-radius:12px;padding:13px 15px;font-size:12px;margin:22px 0}.empty{display:none;text-align:center;padding:35px;background:white;border:1px dashed #cbd3df;border-radius:14px;color:var(--muted)}
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:18px;margin-top:42px}.panel{background:white;border:1px solid var(--line);border-radius:16px;padding:22px}.panel h3{margin:0 0 8px}.panel p{color:var(--muted);font-size:13px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.step{background:#f7f8fa;border-radius:12px;padding:14px}.step b{display:block;margin-bottom:4px}.step span{font-size:12px;color:var(--muted)}
+footer{background:var(--navy);color:#d8e0eb;padding:35px 0}.foot{display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}.foot p{font-size:12px;color:#aab7c8;max-width:600px}.foot a{font-size:12px;color:#d8e0eb;margin-right:14px}
+.comparebar{position:sticky;bottom:12px;z-index:5;display:none;margin:18px auto 0;background:#17263d;color:white;padding:13px 16px;border-radius:14px;box-shadow:0 8px 28px #0b172b40;align-items:center;justify-content:space-between;gap:12px}.comparebar button{background:var(--gold);border:0;padding:9px 13px;border-radius:8px;font-weight:800}.modal{display:none;position:fixed;inset:0;background:#07111fcc;z-index:10;padding:20px;align-items:center;justify-content:center}.modal.open{display:flex}.modalbox{background:white;border-radius:16px;max-width:680px;width:100%;max-height:85vh;overflow:auto;padding:24px}.modalhead{display:flex;justify-content:space-between;gap:12px}.close{border:0;background:#edf1f5;border-radius:8px;padding:7px 11px;cursor:pointer}.table{width:100%;border-collapse:collapse;margin-top:15px}.table td,.table th{padding:11px;border-bottom:1px solid var(--line);text-align:left;font-size:13px}.table th{color:var(--muted);width:34%}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}.split{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.navlinks{gap:10px}.navlinks a{display:none}}
+@media(max-width:540px){.grid{grid-template-columns:1fr}.nav{height:66px}.brand{font-size:21px}.hero{padding:42px 0}.searchbar{flex-direction:column}.searchbar button{width:100%}.section-head{display:block}.region{font-size:12px}.card{min-height:220px}}
+</style>
+</head>
+<body>
+<header class="top">
+ <div class="wrap nav">
+  <a class="brand" href="#">BEI<span>CHECK</span></a>
+  <nav class="navlinks"><a href="#discover">Discover</a><a href="#how">How it works</a><a href="#about">About</a></nav>
+  <select class="region" id="region" aria-label="Choose your region"><option value="global">International</option><option value="uganda">Uganda</option></select>
+ </div>
+</header>
+<section class="hero">
+ <div class="wrap">
+  <div class="eyebrow">Independent technology discovery</div>
+  <h1>Find technology worth your money.</h1>
+  <p>Explore useful software, gadgets and practical buying guidance. Compare what matters before you choose.</p>
+  <div class="searchbar"><input id="search" type="search" placeholder="Search software, laptops, gadgets..." aria-label="Search products"><button id="searchBtn">Search BeiCheck</button></div>
+  <p class="hero-note">Clear explanations. Useful comparisons. Better-informed decisions.</p>
+ </div>
+</section>
+<main class="wrap">
+ <section id="discover">
+  <div class="section-head"><div><div class="eyebrow" style="color:#9a6b16">Explore</div><h2>Discover technology</h2><p>Browse a curated starter collection.</p></div></div>
+  <div class="filters" id="filters">
+   <button class="chip active" data-cat="All">All</button><button class="chip" data-cat="Software">Software</button><button class="chip" data-cat="Laptops">Laptops</button><button class="chip" data-cat="Gadgets">Gadgets</button><button class="chip" data-cat="Learning">Learning</button>
+  </div>
+  <div class="grid" id="products"></div>
+  <div class="empty" id="empty">No matching items. Try another search or category.</div>
+  <div class="notice"><b>Launch preview:</b> These are example entries to demonstrate BeiCheck's layout and comparison tools. They are not live offers, verified merchant listings, current prices or affiliate links. No purchase commission is currently active.</div>
+ </section>
+ <section class="split" id="how">
+  <div class="panel">
+   <h3>How BeiCheck works</h3>
+   <p>Our goal is to make technology choices easier through practical information, transparent comparisons and carefully selected recommendations.</p>
+   <div class="steps">
+    <div class="step"><b>01 · Discover</b><span>Find a tool or product for your needs.</span></div>
+    <div class="step"><b>02 · Compare</b><span>Review useful features and trade-offs.</span></div>
+    <div class="step"><b>03 · Decide</b><span>Visit a provider and check current terms.</span></div>
+   </div>
+  </div>
+  <div class="panel" id="about">
+   <h3>Built around informed choices</h3>
+   <p>BeiCheck is an independent technology discovery project serving readers in Uganda and internationally. We aim to explain who a product may suit, what to consider and what to verify before buying.</p>
+   <p><b>Our promise:</b> We will identify sponsored placements and affiliate links clearly. Commercial relationships will not determine our editorial conclusions.</p>
+  </div>
+ </section>
+</main>
+<div class="wrap"><div class="comparebar" id="comparebar"><span id="compareCount">0 selected</span><div><button id="compareBtn">Compare selected</button> <button id="clearBtn" style="background:#dce4ee">Clear</button></div></div></div>
+<footer>
+ <div class="wrap foot">
+  <div><a class="brand" href="#" style="color:white">BEI<span>CHECK</span></a><p>Discover technology worth your money. Independent information for better-informed choices.</p></div>
+  <div><a href="#discover">Discover</a><a href="#how">How it works</a><a href="mailto:hello@beicheck.example">Contact (setup placeholder)</a></div>
+ </div>
+ <div class="wrap"><p>© <span id="year"></span> BeiCheck. Product information in this preview is illustrative. Always confirm specifications, availability, prices and terms with the provider.</p></div>
+</footer>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modalbox"><div class="modalhead"><div><div class="eyebrow" style="color:#9a6b16">Comparison</div><h2 id="modalTitle">Compare options</h2></div><button class="close" id="closeModal">Close</button></div><div id="modalContent"></div></div></div>
+<script>
+const catalogue = [
+ {id:"software-workspace",name:"Online workspace tools",category:"Software",icon:"🗂️",region:["global","uganda"],summary:"Tools for organising notes, tasks and team projects.",best:"People organising personal or team work",check:"Free-plan limits, export options and privacy settings",type:"Software category guide"},
+ {id:"design-tools",name:"Design and visual tools",category:"Software",icon:"🎨",region:["global","uganda"],summary:"Explore tools for creating presentations, graphics and simple visual assets.",best:"Students, creators and small teams",check:"Commercial-use terms, watermark rules and paid features",type:"Software category guide"},
+ {id:"cloud-storage",name:"Cloud storage services",category:"Software",icon:"☁️",region:["global","uganda"],summary:"Understand storage plans, file sharing and backup options.",best:"People managing files across devices",check:"Storage limits, recovery policy and recurring fees",type:"Software category guide"},
+ {id:"student-laptop",name:"Laptop buying checklist",category:"Laptops",icon:"💻",region:["global","uganda"],summary:"A practical checklist for choosing a laptop for study and everyday work.",best:"Students and first-time laptop buyers",check:"Processor generation, memory, storage, battery and warranty",type:"Buying guide"},
+ {id:"work-laptop",name:"Laptop for remote work",category:"Laptops",icon:"⌨️",region:["global","uganda"],summary:"Compare the features that matter for browser-based work and video calls.",best:"Remote workers and home offices",check:"Webcam, RAM, keyboard, ports and repair support",type:"Buying guide"},
+ {id:"audio-gadgets",name:"Headphones and earbuds",category:"Gadgets",icon:"🎧",region:["global","uganda"],summary:"Learn how to compare comfort, microphone quality and battery life.",best:"Commuters, learners and callers",check:"Return policy, fit, microphone tests and battery claims",type:"Buying guide"},
+ {id:"phone-accessories",name:"Phone accessories",category:"Gadgets",icon:"🔌",region:["global","uganda"],summary:"What to check when choosing chargers, cables and power banks.",best:"Smartphone owners",check:"Device compatibility, safety certification and warranty",type:"Buying guide"},
+ {id:"online-learning",name:"Online learning platforms",category:"Learning",icon:"📚",region:["global","uganda"],summary:"Compare course formats, certificates, costs and learning support.",best:"Independent learners and career changers",check:"Course quality, refund terms and certificate recognition",type:"Digital service guide"}
+];
+let category="All", selected=new Set();
+const $=id=>document.getElementById(id);
+function render(){
+ const term=$("search").value.trim().toLowerCase(), region=$("region").value;
+ const items=catalogue.filter(p=>(category==="All"||p.category===category)&&p.region.includes(region)&&(`${p.name} ${p.category} ${p.summary} ${p.best}`).toLowerCase().includes(term));
+ $("products").innerHTML=items.map(p=>`<article class="card"><div class="cardtop"><div class="iconbox">${p.icon}</div><span class="tag">${p.category}</span></div><h3>${p.name}</h3><p>${p.summary}</p><div class="meta"><span>${p.type}</span><span>•</span><span>${p.region.includes("uganda")?"Uganda + international":"International"}</span></div><div class="cardfoot"><button class="textbtn" data-details="${p.id}">View details →</button><label class="comparecheck"><input type="checkbox" data-compare="${p.id}" ${selected.has(p.id)?"checked":""}> Compare</label></div></article>`).join("");
+ $("empty").style.display=items.length?"none":"block";
+ document.querySelectorAll("[data-details]").forEach(b=>b.addEventListener("click",()=>details(b.dataset.details)));
+ document.querySelectorAll("[data-compare]").forEach(c=>c.addEventListener("change",()=>toggle(c.dataset.compare,c.checked)));
+}
+function details(id){const p=catalogue.find(x=>x.id===id);$("modalTitle").textContent=p.name;$("modalContent").innerHTML=`<p>${p.summary}</p><table class="table"><tr><th>Category</th><td>${p.category}</td></tr><tr><th>Who it may suit</th><td>${p.best}</td></tr><tr><th>What to check</th><td>${p.check}</td></tr><tr><th>Listing status</th><td>Editorial guide / example entry. No merchant offer attached.</td></tr></table><p style="font-size:12px;color:#667085">BeiCheck will add verified provider information and approved referral links only after checking the source and programme terms.</p>`;$("modal").classList.add("open")}
+function toggle(id,on){if(on&&selected.size>=3){alert("Compare up to three items at a time.");render();return}on?selected.add(id):selected.delete(id);updateCompare()}
+function updateCompare(){$("comparebar").style.display=selected.size?"flex":"none";$("compareCount").textContent=`${selected.size} selected`}
+$("filters").addEventListener("click",e=>{const b=e.target.closest("[data-cat]");if(!b)return;category=b.dataset.cat;document.querySelectorAll(".chip").forEach(x=>x.classList.toggle("active",x===b));render()});
+$("searchBtn").addEventListener("click",render);$("search").addEventListener("input",render);$("region").addEventListener("change",render);
+$("clearBtn").addEventListener("click",()=>{selected.clear();render();updateCompare()});
+$("compareBtn").addEventListener("click",()=>{const items=[...selected].map(id=>catalogue.find(p=>p.id===id));$("modalTitle").textContent="Compare selected guides";$("modalContent").innerHTML=`<table class="table"><tr><th>What to compare</th>${items.map(p=>`<td><b>${p.name}</b></td>`).join("")}</tr><tr><th>Category</th>${items.map(p=>`<td>${p.category}</td>`).join("")}</tr><tr><th>Best suited for</th>${items.map(p=>`<td>${p.best}</td>`).join("")}</tr><tr><th>Check before choosing</th>${items.map(p=>`<td>${p.check}</td>`).join("")}</tr></table>`;$("modal").classList.add("open")});
+$("closeModal").addEventListener("click",()=>$("modal").classList.remove("open"));$("modal").addEventListener("click",e=>{if(e.target===$("modal"))$("modal").classList.remove("open")});
+$("year").textContent=new Date().getFullYear();render();
+</script>
+</body></html>
